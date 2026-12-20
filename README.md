@@ -27,7 +27,8 @@ To formulate a C program to convert a decimal number into its binary equivalent 
   Display the binary digits in reverse order (from i-1 down to 0).
 ### Step 8: 
    Stop
-# Program:
+# Program:<img width="511" height="721" alt="image" src="https://github.com/user-attachments/assets/ef386e49-6942-46f0-8bcb-02d85e257c6a" />
+
 # Output:
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -66,7 +67,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 - Print the saddle point value and its position.
 ### Step 9: 
   Stop
-# Program:
+# Program:<img width="750" height="612" alt="image" src="https://github.com/user-attachments/assets/a4e0c053-149b-4592-803a-2c606c98af0f" />
+
 # Output:
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -100,7 +102,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Print the reversed string.
 ### Step 10: 
   Stop
-# Program:
+# Program:<img width="652" height="701" alt="image" src="https://github.com/user-attachments/assets/7ed03e00-0576-45c0-90de-3096da61d0ae" />
+
 # Output:
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -134,7 +137,9 @@ Thus, the program was implemented and executed successfully, and the required ou
   Repeat Step 6 for all characters.
 ### Step 8:
   Stop
-# Program:
+# Program:<img width="728" height="748" alt="image" src="https://github.com/user-attachments/assets/9cde899c-e769-4845-b6d9-4118191efc50" />
+<img width="638" height="292" alt="image" src="https://github.com/user-attachments/assets/33d4499f-a9a9-4f8e-9f71-9da9be51d3b9" />
+
 # Output:
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -168,7 +173,8 @@ Thus, the program was implemented and executed successfully, and the required ou
   Print all words that are not marked as duplicates.
 ### Step 8: 
   Stop
-# Program:
+# Program:<img width="673" height="662" alt="image" src="https://github.com/user-attachments/assets/a0e11e52-2fe3-48c6-84dc-35840245af96" />
+
 # Output:
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
